@@ -1,0 +1,29 @@
+  Sizes below are on-disk install artifacts for the agents documented in this repo (active/current version).
+  Session/config/cache dirs are excluded.
+
+  ┌──────┬──────────┬──────┬─────────────────────────────────────────────────────────┐
+  │ Rank │ Agent    │ Size │ Install location                                        │
+  ├──────┼──────────┼──────┼─────────────────────────────────────────────────────────┤
+  │ 1    │ pi       │ 161M │ ~/.pi/agent/bin + install/releases/1.2.0                │
+  ├──────┼──────────┼──────┼─────────────────────────────────────────────────────────┤
+  │ 2    │ agy      │ 200M │ ~/.local/bin/agy                                        │
+  ├──────┼──────────┼──────┼─────────────────────────────────────────────────────────┤
+  │ 3    │ kilo     │ 212M │ ~/.kilo                                                 │
+  ├──────┼──────────┼──────┼─────────────────────────────────────────────────────────┤
+  │ 4    │ opencode │ 240M │ ~/.opencode                                             │
+  ├──────┼──────────┼──────┼─────────────────────────────────────────────────────────┤
+  │ 5    │ claude   │ 253M │ ~/.local/share/claude/versions/2.1.299                  │
+  ├──────┼──────────┼──────┼─────────────────────────────────────────────────────────┤
+  │ 6    │ goose    │ 294M │ ~/.local/bin/goose                                      │
+  ├──────┼──────────┼──────┼─────────────────────────────────────────────────────────┤
+  │ 7    │ nanobot  │ 298M │ ~/.local/share/uv/tools/nanobot-ai                      │
+  ├──────┼──────────┼──────┼─────────────────────────────────────────────────────────┤
+  │ 8    │ junie    │ 419M │ ~/.local/bin/junie + ~/.local/share/junie               │
+  ├──────┼──────────┼──────┼─────────────────────────────────────────────────────────┤
+  │ 9    │ cursor   │ 561M │ ~/.local/share/cursor-agent/versions/2026.10.14-0f9edde │
+  ├──────┼──────────┼──────┼─────────────────────────────────────────────────────────┤
+  │ 10   │ hermes   │ 2.7G │ ~/.hermes/{hermes-agent,installs,tools}                 │
+  └──────┴──────────┴──────┴─────────────────────────────────────────────────────────┘
+
+  With all retained versions (where old builds are still present): pi 325M → claude 742M → cursor 1.6G; hermes stays ~2.7G.
+  Leftovers not counted above: agy.*.old (211M), hermes cache (285M), cursor origin CLI (101M).
